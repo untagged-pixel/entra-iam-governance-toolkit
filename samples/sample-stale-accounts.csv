@@ -1,0 +1,4 @@
+"UserPrincipalName","DisplayName","UserType","Department","CreatedDateTime","LastInteractiveSignIn","LastNonInteractiveSignIn","DaysSinceLastActivity","Finding"
+"j.doe@contoso-lab.onmicrosoft.com","Jordan Doe","Member","Operations","2024-06-12T15:10:00Z","2026-07-18T13:42:11Z","2026-07-20T08:15:02Z","134","InactiveOver90d"
+"vendor.alex_partner.com#EXT#@contoso-lab.onmicrosoft.com","Alex Rivera (Vendor)","Guest","External Audit","2025-11-03T18:00:00Z","2026-05-02T19:11:45Z","","213","InactiveOver90d"
+"svc.legacyreport@contoso-lab.onmicrosoft.com","Legacy Reporting Account","Member","IT","2025-08-19T10:05:00Z","","","Never","NeverSignedIn_CreatedOver90d"
